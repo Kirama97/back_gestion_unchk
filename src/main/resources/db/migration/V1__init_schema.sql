@@ -1,0 +1,15 @@
+-- ==============================================================
+-- V1 : Initialisation du schema de la base gestion_unchk
+-- Ajoutez ici vos instructions CREATE TABLE
+-- ==============================================================
+
+-- Exemple :
+-- CREATE TABLE utilisateurs (
+--     id         BIGINT AUTO_INCREMENT PRIMARY KEY,
+--     nom        VARCHAR(100) NOT NULL,
+--     prenom     VARCHAR(100) NOT NULL,
+--     email      VARCHAR(150) NOT NULL UNIQUE,
+--     mot_de_passe VARCHAR(255) NOT NULL,
+--     role       ENUM('ADMIN','USER') NOT NULL DEFAULT 'USER',
+--     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+-- );
